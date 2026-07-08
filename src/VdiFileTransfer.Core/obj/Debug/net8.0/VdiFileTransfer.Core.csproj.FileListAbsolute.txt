@@ -1,0 +1,11 @@
+D:\vdifile\src\VdiFileTransfer.Core\bin\Debug\net8.0\VdiFileTransfer.Core.deps.json
+D:\vdifile\src\VdiFileTransfer.Core\bin\Debug\net8.0\VdiFileTransfer.Core.dll
+D:\vdifile\src\VdiFileTransfer.Core\bin\Debug\net8.0\VdiFileTransfer.Core.pdb
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\VdiFileTransfer.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\VdiFileTransfer.Core.AssemblyInfoInputs.cache
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\VdiFileTransfer.Core.AssemblyInfo.cs
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\VdiFileTransfer.Core.csproj.CoreCompileInputs.cache
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\VdiFileTransfer.Core.dll
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\refint\VdiFileTransfer.Core.dll
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\VdiFileTransfer.Core.pdb
+D:\vdifile\src\VdiFileTransfer.Core\obj\Debug\net8.0\ref\VdiFileTransfer.Core.dll

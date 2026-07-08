@@ -1,0 +1,175 @@
+[2026-07-07 16:22:26.690] TRANSFER_START | ID=deafbd82ba0a4288b687b411e0490b97 | File=p.jpeg | Size=140.31 KB (143676 bytes) | Direction=Host → VDI
+[2026-07-07 16:22:27.168] PROGRESS | ID=deafbd82ba0a4288b687b411e0490b97 | File=p.jpeg | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 16:22:27.170] PROGRESS | ID=deafbd82ba0a4288b687b411e0490b97 | File=p.jpeg | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 16:22:27.170] PROGRESS | ID=deafbd82ba0a4288b687b411e0490b97 | File=p.jpeg | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 16:22:28.244] TRANSFER_COMPLETE | ID=deafbd82ba0a4288b687b411e0490b97 | File=p.jpeg | Size=140.31 KB | Duration=00:01.151 | AvgSpeed=0.12 MB/s | SHA256=76461183563729532de5507f49e755a559b07688212d47d3cdf195138e6ac13b
+[2026-07-07 16:23:12.669] TRANSFER_START | ID=e763fe9a557245b1a556c17830ba6c94 | File=g.mp4 | Size=4.62 MB (4839832 bytes) | Direction=Host → VDI
+[2026-07-07 16:23:13.013] PROGRESS | ID=e763fe9a557245b1a556c17830ba6c94 | File=g.mp4 | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 16:23:24.023] PROGRESS | ID=e763fe9a557245b1a556c17830ba6c94 | File=g.mp4 | 50% complete | Speed=0.17 MB/s | Elapsed=00:11
+[2026-07-07 16:24:04.022] PROGRESS | ID=e763fe9a557245b1a556c17830ba6c94 | File=g.mp4 | 75% complete | Speed=0.03 MB/s | Elapsed=00:51
+[2026-07-07 16:25:58.860] TRANSFER_COMPLETE | ID=e763fe9a557245b1a556c17830ba6c94 | File=g.mp4 | Size=4.62 MB | Duration=02:46.016 | AvgSpeed=0.03 MB/s | SHA256=4bcae75e9006e03ec8a16641278598e8e147dbc54c407dbe9c43910dd78a0320
+[2026-07-07 18:30:35.106] TRANSFER_START | ID=aba0353f593a4a62841a75406a4a2a09 | File=g.mp4 | Size=4.62 MB (4839832 bytes) | Direction=Host → VDI
+[2026-07-07 18:30:35.379] PROGRESS | ID=aba0353f593a4a62841a75406a4a2a09 | File=g.mp4 | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:30:35.392] PROGRESS | ID=aba0353f593a4a62841a75406a4a2a09 | File=g.mp4 | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:30:35.406] PROGRESS | ID=aba0353f593a4a62841a75406a4a2a09 | File=g.mp4 | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:31:10.239] TRANSFER_FAILED | ID=aba0353f593a4a62841a75406a4a2a09 | File=g.mp4 | Error=Cancelled | BytesTransferred=4.62 MB | Elapsed=00:35
+[2026-07-07 18:31:51.606] TRANSFER_START | ID=f7a45e6d3e9d44c996f90ceef1b769d6 | File=p.jpeg | Size=140.31 KB (143676 bytes) | Direction=Host → VDI
+[2026-07-07 18:31:53.509] PROGRESS | ID=f7a45e6d3e9d44c996f90ceef1b769d6 | File=p.jpeg | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:31:53.606] PROGRESS | ID=f7a45e6d3e9d44c996f90ceef1b769d6 | File=p.jpeg | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:31:53.606] PROGRESS | ID=f7a45e6d3e9d44c996f90ceef1b769d6 | File=p.jpeg | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:31:54.738] TRANSFER_COMPLETE | ID=f7a45e6d3e9d44c996f90ceef1b769d6 | File=p.jpeg | Size=140.31 KB | Duration=00:01.547 | AvgSpeed=0.09 MB/s | SHA256=76461183563729532de5507f49e755a559b07688212d47d3cdf195138e6ac13b
+[2026-07-07 18:32:34.134] TRANSFER_START | ID=1b688d3cb28c4c75b0b8afc048192591 | File=a.pdf | Size=4.27 MB (4477272 bytes) | Direction=Host → VDI
+[2026-07-07 18:32:34.475] PROGRESS | ID=1b688d3cb28c4c75b0b8afc048192591 | File=a.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:32:34.489] PROGRESS | ID=1b688d3cb28c4c75b0b8afc048192591 | File=a.pdf | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:32:34.505] PROGRESS | ID=1b688d3cb28c4c75b0b8afc048192591 | File=a.pdf | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-07 18:33:34.541] TRANSFER_COMPLETE | ID=1b688d3cb28c4c75b0b8afc048192591 | File=a.pdf | Size=4.27 MB | Duration=01:00.269 | AvgSpeed=0.07 MB/s | SHA256=d1bc672dcead95ace42616781c44552fb8874b18421023ff053bcd6fd77d1749
+[2026-07-08 10:56:33.198] TRANSFER_START | ID=1809db0fb5d241d28155bc57b990fcff | File=g.mp4 | Size=4.62 MB (4839832 bytes) | Direction=Host → VDI
+[2026-07-08 10:56:33.830] PROGRESS | ID=1809db0fb5d241d28155bc57b990fcff | File=g.mp4 | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 10:56:33.893] PROGRESS | ID=1809db0fb5d241d28155bc57b990fcff | File=g.mp4 | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 10:56:33.934] PROGRESS | ID=1809db0fb5d241d28155bc57b990fcff | File=g.mp4 | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 10:56:38.762] TRANSFER_COMPLETE | ID=1809db0fb5d241d28155bc57b990fcff | File=g.mp4 | Size=4.62 MB | Duration=00:05.135 | AvgSpeed=0.9 MB/s | SHA256=4bcae75e9006e03ec8a16641278598e8e147dbc54c407dbe9c43910dd78a0320
+[2026-07-08 10:57:41.530] TRANSFER_START | ID=431d8c753ab1498a816692e0ba6b5f3c | File=all_bg.mp4 | Size=255.25 MB (267650406 bytes) | Direction=Host → VDI
+[2026-07-08 10:58:14.203] PROGRESS | ID=431d8c753ab1498a816692e0ba6b5f3c | File=all_bg.mp4 | 25% complete | Speed=2.04 MB/s | Elapsed=00:32
+[2026-07-08 10:58:50.030] PROGRESS | ID=431d8c753ab1498a816692e0ba6b5f3c | File=all_bg.mp4 | 50% complete | Speed=1.96 MB/s | Elapsed=01:08
+[2026-07-08 10:59:24.161] PROGRESS | ID=431d8c753ab1498a816692e0ba6b5f3c | File=all_bg.mp4 | 75% complete | Speed=1.79 MB/s | Elapsed=01:42
+[2026-07-08 11:00:01.843] TRANSFER_COMPLETE | ID=431d8c753ab1498a816692e0ba6b5f3c | File=all_bg.mp4 | Size=255.25 MB | Duration=02:20.191 | AvgSpeed=1.82 MB/s | SHA256=7d226dbf3c7f505165c2e56de27a833e2dffcb4b3f32f25b2d4a3d843b0a0de9
+[2026-07-08 11:02:57.861] TRANSFER_START | ID=58099bc4b6c34914bd490ad9fc32afc5 | File=test_transfer.ps1 | Size=3.94 KB (4030 bytes) | Direction=Host → VDI
+[2026-07-08 11:02:57.997] PROGRESS | ID=58099bc4b6c34914bd490ad9fc32afc5 | File=test_transfer.ps1 | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:02:57.997] PROGRESS | ID=58099bc4b6c34914bd490ad9fc32afc5 | File=test_transfer.ps1 | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:02:57.997] PROGRESS | ID=58099bc4b6c34914bd490ad9fc32afc5 | File=test_transfer.ps1 | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:02:58.258] TRANSFER_COMPLETE | ID=58099bc4b6c34914bd490ad9fc32afc5 | File=test_transfer.ps1 | Size=3.94 KB | Duration=00:00.268 | AvgSpeed=0.01 MB/s | SHA256=e185fa4ab61a610153535595a6d345d63262a8eef6485736f3bc13f718f99255
+[2026-07-08 11:04:40.661] TRANSFER_START | ID=66b3af4201ee44b88cf89cfd0bad88a7 | File=2.zip | Size=3.63 GB (3902836607 bytes) | Direction=Host → VDI
+[2026-07-08 11:13:52.151] PROGRESS | ID=66b3af4201ee44b88cf89cfd0bad88a7 | File=2.zip | 25% complete | Speed=1.78 MB/s | Elapsed=09:11
+[2026-07-08 11:23:09.189] PROGRESS | ID=66b3af4201ee44b88cf89cfd0bad88a7 | File=2.zip | 50% complete | Speed=2.37 MB/s | Elapsed=18:28
+[2026-07-08 11:33:46.070] PROGRESS | ID=66b3af4201ee44b88cf89cfd0bad88a7 | File=2.zip | 75% complete | Speed=1.5 MB/s | Elapsed=29:05
+[2026-07-08 11:43:53.080] TRANSFER_COMPLETE | ID=66b3af4201ee44b88cf89cfd0bad88a7 | File=2.zip | Size=3.63 GB | Duration=39:12.297 | AvgSpeed=1.58 MB/s | SHA256=94914ee8f8cfcb3376c1f57821e8d1b7bbfa8c92bf7c45cc9de3523d74376f85
+[2026-07-08 11:52:56.417] TRANSFER_START | ID=9f46400b99da41e0b511908fa19fdb46 | File=1KB.bin | Size=1 KB (1024 bytes) | Direction=Host → VDI
+[2026-07-08 11:52:56.647] PROGRESS | ID=9f46400b99da41e0b511908fa19fdb46 | File=1KB.bin | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:52:56.647] PROGRESS | ID=9f46400b99da41e0b511908fa19fdb46 | File=1KB.bin | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:52:56.647] PROGRESS | ID=9f46400b99da41e0b511908fa19fdb46 | File=1KB.bin | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:52:56.766] TRANSFER_COMPLETE | ID=9f46400b99da41e0b511908fa19fdb46 | File=1KB.bin | Size=1 KB | Duration=00:00.123 | AvgSpeed=0.01 MB/s | SHA256=5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef
+[2026-07-08 11:56:27.073] TRANSFER_START | ID=79051e9834be455682c6bb5cc40b3123 | File=10KB.bin | Size=10 KB (10240 bytes) | Direction=Host → VDI
+[2026-07-08 11:56:27.196] PROGRESS | ID=79051e9834be455682c6bb5cc40b3123 | File=10KB.bin | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:56:27.196] PROGRESS | ID=79051e9834be455682c6bb5cc40b3123 | File=10KB.bin | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:56:27.196] PROGRESS | ID=79051e9834be455682c6bb5cc40b3123 | File=10KB.bin | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:56:27.263] TRANSFER_COMPLETE | ID=79051e9834be455682c6bb5cc40b3123 | File=10KB.bin | Size=10 KB | Duration=00:00.072 | AvgSpeed=0.13 MB/s | SHA256=84ff92691f909a05b224e1c56abb4864f01b4f8e3c854e4bb4c7baf1d3f6d652
+[2026-07-08 11:57:07.241] TRANSFER_START | ID=453b4a5a1a6a4fabbc34a81f14fd830c | File=10MB.bin | Size=10 MB (10485760 bytes) | Direction=Host → VDI
+[2026-07-08 11:57:07.394] PROGRESS | ID=453b4a5a1a6a4fabbc34a81f14fd830c | File=10MB.bin | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:57:07.416] PROGRESS | ID=453b4a5a1a6a4fabbc34a81f14fd830c | File=10MB.bin | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:57:07.439] PROGRESS | ID=453b4a5a1a6a4fabbc34a81f14fd830c | File=10MB.bin | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:57:08.193] TRANSFER_COMPLETE | ID=453b4a5a1a6a4fabbc34a81f14fd830c | File=10MB.bin | Size=10 MB | Duration=00:00.828 | AvgSpeed=12.07 MB/s | SHA256=e5b844cc57f57094ea4585e235f36c78c1cd222262bb89d53c94dcb4d6b3e55d
+[2026-07-08 11:58:24.338] TRANSFER_START | ID=af84963145e64d4fbfa17cb9f931304d | File=50MB.bin | Size=50 MB (52428800 bytes) | Direction=Host → VDI
+[2026-07-08 11:58:25.166] PROGRESS | ID=af84963145e64d4fbfa17cb9f931304d | File=50MB.bin | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 11:58:25.728] PROGRESS | ID=af84963145e64d4fbfa17cb9f931304d | File=50MB.bin | 50% complete | Speed=19.04 MB/s | Elapsed=00:01
+[2026-07-08 11:58:26.170] PROGRESS | ID=af84963145e64d4fbfa17cb9f931304d | File=50MB.bin | 75% complete | Speed=19.04 MB/s | Elapsed=00:01
+[2026-07-08 11:58:27.243] TRANSFER_COMPLETE | ID=af84963145e64d4fbfa17cb9f931304d | File=50MB.bin | Size=50 MB | Duration=00:02.789 | AvgSpeed=17.92 MB/s | SHA256=8565a714dca840f8652c5bae9249ab05f5fb5a4f9f13fbe23304b10f68252da2
+[2026-07-08 11:59:07.850] TRANSFER_START | ID=1dd7ba8c2a894fea9261e08cc0045b7e | File=100MB.bin | Size=100 MB (104857600 bytes) | Direction=Host → VDI
+[2026-07-08 11:59:09.329] PROGRESS | ID=1dd7ba8c2a894fea9261e08cc0045b7e | File=100MB.bin | 25% complete | Speed=17.76 MB/s | Elapsed=00:01
+[2026-07-08 11:59:10.792] PROGRESS | ID=1dd7ba8c2a894fea9261e08cc0045b7e | File=100MB.bin | 50% complete | Speed=17.47 MB/s | Elapsed=00:02
+[2026-07-08 11:59:12.719] PROGRESS | ID=1dd7ba8c2a894fea9261e08cc0045b7e | File=100MB.bin | 75% complete | Speed=15.69 MB/s | Elapsed=00:04
+[2026-07-08 11:59:14.406] TRANSFER_COMPLETE | ID=1dd7ba8c2a894fea9261e08cc0045b7e | File=100MB.bin | Size=100 MB | Duration=00:06.442 | AvgSpeed=15.52 MB/s | SHA256=20492a4d0d84f8beb1767f6616229f85d44c2827b64bdbfb260ee12fa1109e0e
+[2026-07-08 11:59:37.215] TRANSFER_START | ID=0ec2b45e3e064332951889353c49e90e | File=1GB.bin | Size=1 GB (1073741824 bytes) | Direction=Host → VDI
+[2026-07-08 11:59:49.712] PROGRESS | ID=0ec2b45e3e064332951889353c49e90e | File=1GB.bin | 25% complete | Speed=22.09 MB/s | Elapsed=00:12
+[2026-07-08 12:00:02.767] PROGRESS | ID=0ec2b45e3e064332951889353c49e90e | File=1GB.bin | 50% complete | Speed=17.76 MB/s | Elapsed=00:25
+[2026-07-08 12:00:15.437] PROGRESS | ID=0ec2b45e3e064332951889353c49e90e | File=1GB.bin | 75% complete | Speed=21.11 MB/s | Elapsed=00:38
+[2026-07-08 12:00:28.051] TRANSFER_COMPLETE | ID=0ec2b45e3e064332951889353c49e90e | File=1GB.bin | Size=1 GB | Duration=00:50.651 | AvgSpeed=20.22 MB/s | SHA256=49bc20df15e412a64472421e13fe86ff1c5165e18b2afccf160d4dc19fe68a14
+[2026-07-08 12:19:15.237] TRANSFER_START | ID=bcd7962054ee48c3bf8f65bee38990c7 | File=10KB_test.pdf | Size=10 KB (10240 bytes) | Direction=Host → VDI
+[2026-07-08 12:19:15.774] PROGRESS | ID=bcd7962054ee48c3bf8f65bee38990c7 | File=10KB_test.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:19:15.774] PROGRESS | ID=bcd7962054ee48c3bf8f65bee38990c7 | File=10KB_test.pdf | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:19:15.774] PROGRESS | ID=bcd7962054ee48c3bf8f65bee38990c7 | File=10KB_test.pdf | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:19:15.902] TRANSFER_COMPLETE | ID=bcd7962054ee48c3bf8f65bee38990c7 | File=10KB_test.pdf | Size=10 KB | Duration=00:00.492 | AvgSpeed=0.02 MB/s | SHA256=2b8bcde661171100a192c9a084a9e3bb4391848594b877524f4c7f7cb43fbdb7
+[2026-07-08 12:20:45.269] TRANSFER_START | ID=460b84f8f4124fb8ab6104cca6341a21 | File=10MB_test.pdf | Size=10 MB (10485760 bytes) | Direction=Host → VDI
+[2026-07-08 12:20:45.833] PROGRESS | ID=460b84f8f4124fb8ab6104cca6341a21 | File=10MB_test.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:20:45.865] PROGRESS | ID=460b84f8f4124fb8ab6104cca6341a21 | File=10MB_test.pdf | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:20:45.895] PROGRESS | ID=460b84f8f4124fb8ab6104cca6341a21 | File=10MB_test.pdf | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:20:46.537] TRANSFER_COMPLETE | ID=460b84f8f4124fb8ab6104cca6341a21 | File=10MB_test.pdf | Size=10 MB | Duration=00:01.142 | AvgSpeed=8.75 MB/s | SHA256=3e2f522983cf83f2d73a3c1a2b653d9fa6c25902ea73d0b20cb5126347c718f6
+[2026-07-08 12:21:16.595] TRANSFER_START | ID=19dacda1d7d54e1f80bccfbbf0632255 | File=50MB_test.pdf | Size=50 MB (52428800 bytes) | Direction=Host → VDI
+[2026-07-08 12:21:17.687] PROGRESS | ID=19dacda1d7d54e1f80bccfbbf0632255 | File=50MB_test.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:21:18.385] PROGRESS | ID=19dacda1d7d54e1f80bccfbbf0632255 | File=50MB_test.pdf | 50% complete | Speed=12.52 MB/s | Elapsed=00:01
+[2026-07-08 12:21:18.925] PROGRESS | ID=19dacda1d7d54e1f80bccfbbf0632255 | File=50MB_test.pdf | 75% complete | Speed=14.55 MB/s | Elapsed=00:02
+[2026-07-08 12:21:22.314] TRANSFER_COMPLETE | ID=19dacda1d7d54e1f80bccfbbf0632255 | File=50MB_test.pdf | Size=50 MB | Duration=00:05.596 | AvgSpeed=8.93 MB/s | SHA256=e8fcf20b36647db7d484216fb6bcb636ca7f2f0b570a806af83624ea5db22cec
+[2026-07-08 12:21:38.161] TRANSFER_START | ID=3ace7763bd234573bff7371cd1d08617 | File=100MB_test.pdf | Size=100 MB (104857600 bytes) | Direction=Host → VDI
+[2026-07-08 12:21:39.664] PROGRESS | ID=3ace7763bd234573bff7371cd1d08617 | File=100MB_test.pdf | 25% complete | Speed=16.98 MB/s | Elapsed=00:01
+[2026-07-08 12:21:41.079] PROGRESS | ID=3ace7763bd234573bff7371cd1d08617 | File=100MB_test.pdf | 50% complete | Speed=17.06 MB/s | Elapsed=00:02
+[2026-07-08 12:21:42.239] PROGRESS | ID=3ace7763bd234573bff7371cd1d08617 | File=100MB_test.pdf | 75% complete | Speed=18.5 MB/s | Elapsed=00:03
+[2026-07-08 12:21:43.807] TRANSFER_COMPLETE | ID=3ace7763bd234573bff7371cd1d08617 | File=100MB_test.pdf | Size=100 MB | Duration=00:05.525 | AvgSpeed=18.1 MB/s | SHA256=fc80c8c3faeddc1a94d39cde124611ef1e650619245cfdbdd303ae1a7fc26caf
+[2026-07-08 12:22:26.003] TRANSFER_START | ID=94ceff5a1550446697433a0bee3f4541 | File=100MB_test.pdf | Size=100 MB (104857600 bytes) | Direction=Host → VDI
+[2026-07-08 12:22:27.476] PROGRESS | ID=94ceff5a1550446697433a0bee3f4541 | File=100MB_test.pdf | 25% complete | Speed=16.37 MB/s | Elapsed=00:01
+[2026-07-08 12:22:28.998] PROGRESS | ID=94ceff5a1550446697433a0bee3f4541 | File=100MB_test.pdf | 50% complete | Speed=17.59 MB/s | Elapsed=00:02
+[2026-07-08 12:22:30.312] PROGRESS | ID=94ceff5a1550446697433a0bee3f4541 | File=100MB_test.pdf | 75% complete | Speed=16.85 MB/s | Elapsed=00:04
+[2026-07-08 12:22:32.028] TRANSFER_COMPLETE | ID=94ceff5a1550446697433a0bee3f4541 | File=100MB_test.pdf | Size=100 MB | Duration=00:05.904 | AvgSpeed=16.94 MB/s | SHA256=fc80c8c3faeddc1a94d39cde124611ef1e650619245cfdbdd303ae1a7fc26caf
+[2026-07-08 12:22:42.206] TRANSFER_START | ID=2f83fc280cb2414b8ec511f7ec377c33 | File=50MB_test.pdf | Size=50 MB (52428800 bytes) | Direction=Host → VDI
+[2026-07-08 12:22:43.005] PROGRESS | ID=2f83fc280cb2414b8ec511f7ec377c33 | File=50MB_test.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:22:43.457] PROGRESS | ID=2f83fc280cb2414b8ec511f7ec377c33 | File=50MB_test.pdf | 50% complete | Speed=21.52 MB/s | Elapsed=00:01
+[2026-07-08 12:22:44.219] PROGRESS | ID=2f83fc280cb2414b8ec511f7ec377c33 | File=50MB_test.pdf | 75% complete | Speed=21.52 MB/s | Elapsed=00:01
+[2026-07-08 12:22:45.278] TRANSFER_COMPLETE | ID=2f83fc280cb2414b8ec511f7ec377c33 | File=50MB_test.pdf | Size=50 MB | Duration=00:02.949 | AvgSpeed=16.95 MB/s | SHA256=e8fcf20b36647db7d484216fb6bcb636ca7f2f0b570a806af83624ea5db22cec
+[2026-07-08 12:23:09.501] TRANSFER_START | ID=a00c622003744d898c02d18b9c5a6aa2 | File=100MB_test.pdf | Size=100 MB (104857600 bytes) | Direction=Host → VDI
+[2026-07-08 12:23:10.907] PROGRESS | ID=a00c622003744d898c02d18b9c5a6aa2 | File=100MB_test.pdf | 25% complete | Speed=18.29 MB/s | Elapsed=00:01
+[2026-07-08 12:23:13.527] PROGRESS | ID=a00c622003744d898c02d18b9c5a6aa2 | File=100MB_test.pdf | 50% complete | Speed=13.53 MB/s | Elapsed=00:03
+[2026-07-08 12:23:14.743] PROGRESS | ID=a00c622003744d898c02d18b9c5a6aa2 | File=100MB_test.pdf | 75% complete | Speed=16.21 MB/s | Elapsed=00:05
+[2026-07-08 12:23:16.425] TRANSFER_COMPLETE | ID=a00c622003744d898c02d18b9c5a6aa2 | File=100MB_test.pdf | Size=100 MB | Duration=00:06.808 | AvgSpeed=14.69 MB/s | SHA256=fc80c8c3faeddc1a94d39cde124611ef1e650619245cfdbdd303ae1a7fc26caf
+[2026-07-08 12:23:52.717] TRANSFER_START | ID=d48a3cdbec2d443281763db2e3c715e6 | File=1GB_test.pdf | Size=1 GB (1073741824 bytes) | Direction=Host → VDI
+[2026-07-08 12:24:06.681] PROGRESS | ID=d48a3cdbec2d443281763db2e3c715e6 | File=1GB_test.pdf | 25% complete | Speed=17.05 MB/s | Elapsed=00:13
+[2026-07-08 12:24:22.463] PROGRESS | ID=d48a3cdbec2d443281763db2e3c715e6 | File=1GB_test.pdf | 50% complete | Speed=14 MB/s | Elapsed=00:29
+[2026-07-08 12:24:36.562] PROGRESS | ID=d48a3cdbec2d443281763db2e3c715e6 | File=1GB_test.pdf | 75% complete | Speed=19.75 MB/s | Elapsed=00:43
+[2026-07-08 12:24:52.107] TRANSFER_COMPLETE | ID=d48a3cdbec2d443281763db2e3c715e6 | File=1GB_test.pdf | Size=1 GB | Duration=00:59.269 | AvgSpeed=17.28 MB/s | SHA256=b68989ec8b7231befb91204accedb09a9fdce203af27b15c62ede3d1ff43a238
+[2026-07-08 12:41:43.865] TRANSFER_START | ID=ae85f104ea2a410cbe597b703a88326e | File=10KB_test.pdf | Size=10 KB (10240 bytes) | Direction=VDI → Host
+[2026-07-08 12:41:43.922] PROGRESS | ID=ae85f104ea2a410cbe597b703a88326e | File=10KB_test.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:41:43.922] PROGRESS | ID=ae85f104ea2a410cbe597b703a88326e | File=10KB_test.pdf | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:41:43.922] PROGRESS | ID=ae85f104ea2a410cbe597b703a88326e | File=10KB_test.pdf | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:41:44.025] TRANSFER_COMPLETE | ID=ae85f104ea2a410cbe597b703a88326e | File=10KB_test.pdf | Size=10 KB | Duration=00:00.150 | AvgSpeed=0.06 MB/s | SHA256=2b8bcde661171100a192c9a084a9e3bb4391848594b877524f4c7f7cb43fbdb7
+[2026-07-08 12:42:43.415] TRANSFER_START | ID=4db8520c8453411486e52ed514a7f1da | File=10KB_test.pdf | Size=10 KB (10240 bytes) | Direction=VDI → Host
+[2026-07-08 12:42:43.738] PROGRESS | ID=4db8520c8453411486e52ed514a7f1da | File=10KB_test.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:42:43.738] PROGRESS | ID=4db8520c8453411486e52ed514a7f1da | File=10KB_test.pdf | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:42:43.738] PROGRESS | ID=4db8520c8453411486e52ed514a7f1da | File=10KB_test.pdf | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:42:43.750] TRANSFER_COMPLETE | ID=4db8520c8453411486e52ed514a7f1da | File=10KB_test.pdf | Size=10 KB | Duration=00:00.334 | AvgSpeed=0.03 MB/s | SHA256=2b8bcde661171100a192c9a084a9e3bb4391848594b877524f4c7f7cb43fbdb7
+[2026-07-08 12:43:28.369] TRANSFER_START | ID=2a6e3f5e489c4acfa3ddda833313c22a | File=10MB_test.pdf | Size=10 MB (10485760 bytes) | Direction=VDI → Host
+[2026-07-08 12:43:28.897] PROGRESS | ID=2a6e3f5e489c4acfa3ddda833313c22a | File=10MB_test.pdf | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:43:29.179] PROGRESS | ID=2a6e3f5e489c4acfa3ddda833313c22a | File=10MB_test.pdf | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:43:29.397] PROGRESS | ID=2a6e3f5e489c4acfa3ddda833313c22a | File=10MB_test.pdf | 75% complete | Speed=6.99 MB/s | Elapsed=00:01
+[2026-07-08 12:43:29.605] TRANSFER_COMPLETE | ID=2a6e3f5e489c4acfa3ddda833313c22a | File=10MB_test.pdf | Size=10 MB | Duration=00:01.235 | AvgSpeed=8.09 MB/s | SHA256=3e2f522983cf83f2d73a3c1a2b653d9fa6c25902ea73d0b20cb5126347c718f6
+[2026-07-08 12:44:11.509] TRANSFER_START | ID=8682d538997345419fc54b139fe38fdd | File=50MB_test.pdf | Size=50 MB (52428800 bytes) | Direction=VDI → Host
+[2026-07-08 12:44:12.731] PROGRESS | ID=8682d538997345419fc54b139fe38fdd | File=50MB_test.pdf | 25% complete | Speed=9.94 MB/s | Elapsed=00:01
+[2026-07-08 12:44:14.347] PROGRESS | ID=8682d538997345419fc54b139fe38fdd | File=50MB_test.pdf | 50% complete | Speed=9.14 MB/s | Elapsed=00:02
+[2026-07-08 12:44:15.585] PROGRESS | ID=8682d538997345419fc54b139fe38fdd | File=50MB_test.pdf | 75% complete | Speed=9.11 MB/s | Elapsed=00:04
+[2026-07-08 12:44:16.394] TRANSFER_COMPLETE | ID=8682d538997345419fc54b139fe38fdd | File=50MB_test.pdf | Size=50 MB | Duration=00:04.884 | AvgSpeed=10.24 MB/s | SHA256=e8fcf20b36647db7d484216fb6bcb636ca7f2f0b570a806af83624ea5db22cec
+[2026-07-08 12:44:59.321] TRANSFER_START | ID=a0bd03142cac43dca6015db9a85b4636 | File=100MB_test.pdf | Size=100 MB (104857600 bytes) | Direction=VDI → Host
+[2026-07-08 12:45:01.104] PROGRESS | ID=a0bd03142cac43dca6015db9a85b4636 | File=100MB_test.pdf | 25% complete | Speed=11.49 MB/s | Elapsed=00:01
+[2026-07-08 12:45:02.143] PROGRESS | ID=a0bd03142cac43dca6015db9a85b4636 | File=100MB_test.pdf | 50% complete | Speed=13.55 MB/s | Elapsed=00:02
+[2026-07-08 12:45:04.830] PROGRESS | ID=a0bd03142cac43dca6015db9a85b4636 | File=100MB_test.pdf | 75% complete | Speed=11.69 MB/s | Elapsed=00:05
+[2026-07-08 12:45:06.569] TRANSFER_COMPLETE | ID=a0bd03142cac43dca6015db9a85b4636 | File=100MB_test.pdf | Size=100 MB | Duration=00:07.247 | AvgSpeed=13.8 MB/s | SHA256=fc80c8c3faeddc1a94d39cde124611ef1e650619245cfdbdd303ae1a7fc26caf
+[2026-07-08 12:45:12.666] TRANSFER_START | ID=9e1417d3c0a746fcb90524ed7b3b1675 | File=100MB_test.pdf | Size=100 MB (104857600 bytes) | Direction=VDI → Host
+[2026-07-08 12:45:14.204] PROGRESS | ID=9e1417d3c0a746fcb90524ed7b3b1675 | File=100MB_test.pdf | 25% complete | Speed=13.77 MB/s | Elapsed=00:01
+[2026-07-08 12:45:15.454] PROGRESS | ID=9e1417d3c0a746fcb90524ed7b3b1675 | File=100MB_test.pdf | 50% complete | Speed=16.05 MB/s | Elapsed=00:02
+[2026-07-08 12:45:16.817] PROGRESS | ID=9e1417d3c0a746fcb90524ed7b3b1675 | File=100MB_test.pdf | 75% complete | Speed=17.45 MB/s | Elapsed=00:04
+[2026-07-08 12:45:18.532] TRANSFER_COMPLETE | ID=9e1417d3c0a746fcb90524ed7b3b1675 | File=100MB_test.pdf | Size=100 MB | Duration=00:05.864 | AvgSpeed=17.05 MB/s | SHA256=fc80c8c3faeddc1a94d39cde124611ef1e650619245cfdbdd303ae1a7fc26caf
+[2026-07-08 12:45:55.935] TRANSFER_START | ID=fd47d12109f84bee87473f86d8230ee1 | File=1GB_test.pdf | Size=1 GB (1073741824 bytes) | Direction=VDI → Host
+[2026-07-08 12:46:10.035] PROGRESS | ID=fd47d12109f84bee87473f86d8230ee1 | File=1GB_test.pdf | 25% complete | Speed=18.08 MB/s | Elapsed=00:14
+[2026-07-08 12:46:26.859] PROGRESS | ID=fd47d12109f84bee87473f86d8230ee1 | File=1GB_test.pdf | 50% complete | Speed=16.73 MB/s | Elapsed=00:30
+[2026-07-08 12:46:39.955] PROGRESS | ID=fd47d12109f84bee87473f86d8230ee1 | File=1GB_test.pdf | 75% complete | Speed=21.5 MB/s | Elapsed=00:44
+[2026-07-08 12:46:50.879] TRANSFER_COMPLETE | ID=fd47d12109f84bee87473f86d8230ee1 | File=1GB_test.pdf | Size=1 GB | Duration=00:54.943 | AvgSpeed=18.64 MB/s | SHA256=b68989ec8b7231befb91204accedb09a9fdce203af27b15c62ede3d1ff43a238
+[2026-07-08 12:51:51.998] TRANSFER_START | ID=15efad0974704a93b6f017fb20a70c53 | File=10KB.bin | Size=10 KB (10240 bytes) | Direction=VDI → Host
+[2026-07-08 12:51:52.059] PROGRESS | ID=15efad0974704a93b6f017fb20a70c53 | File=10KB.bin | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:51:52.059] PROGRESS | ID=15efad0974704a93b6f017fb20a70c53 | File=10KB.bin | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:51:52.059] PROGRESS | ID=15efad0974704a93b6f017fb20a70c53 | File=10KB.bin | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:51:52.071] TRANSFER_COMPLETE | ID=15efad0974704a93b6f017fb20a70c53 | File=10KB.bin | Size=10 KB | Duration=00:00.071 | AvgSpeed=0.14 MB/s | SHA256=84ff92691f909a05b224e1c56abb4864f01b4f8e3c854e4bb4c7baf1d3f6d652
+[2026-07-08 12:52:24.608] TRANSFER_START | ID=532da56a122747478f654ee8eef37dc4 | File=10MB.bin | Size=10 MB (10485760 bytes) | Direction=VDI → Host
+[2026-07-08 12:52:24.816] PROGRESS | ID=532da56a122747478f654ee8eef37dc4 | File=10MB.bin | 25% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:52:24.978] PROGRESS | ID=532da56a122747478f654ee8eef37dc4 | File=10MB.bin | 50% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:52:25.018] PROGRESS | ID=532da56a122747478f654ee8eef37dc4 | File=10MB.bin | 75% complete | Speed=0 MB/s | Elapsed=00:00
+[2026-07-08 12:52:25.140] TRANSFER_COMPLETE | ID=532da56a122747478f654ee8eef37dc4 | File=10MB.bin | Size=10 MB | Duration=00:00.531 | AvgSpeed=18.83 MB/s | SHA256=e5b844cc57f57094ea4585e235f36c78c1cd222262bb89d53c94dcb4d6b3e55d
+[2026-07-08 12:53:34.669] TRANSFER_START | ID=338bf46138e24aaab1da81eb1f5a8956 | File=50MB.bin | Size=50 MB (52428800 bytes) | Direction=VDI → Host
+[2026-07-08 12:53:36.234] PROGRESS | ID=338bf46138e24aaab1da81eb1f5a8956 | File=50MB.bin | 25% complete | Speed=7.09 MB/s | Elapsed=00:01
+[2026-07-08 12:53:37.039] PROGRESS | ID=338bf46138e24aaab1da81eb1f5a8956 | File=50MB.bin | 50% complete | Speed=8.34 MB/s | Elapsed=00:02
+[2026-07-08 12:53:37.653] PROGRESS | ID=338bf46138e24aaab1da81eb1f5a8956 | File=50MB.bin | 75% complete | Speed=8.34 MB/s | Elapsed=00:02
+[2026-07-08 12:53:38.358] TRANSFER_COMPLETE | ID=338bf46138e24aaab1da81eb1f5a8956 | File=50MB.bin | Size=50 MB | Duration=00:03.687 | AvgSpeed=13.56 MB/s | SHA256=8565a714dca840f8652c5bae9249ab05f5fb5a4f9f13fbe23304b10f68252da2
+[2026-07-08 12:53:59.423] TRANSFER_START | ID=49e320203cca4b40aaf4a01d4c3c1e3e | File=100MB.bin | Size=100 MB (104857600 bytes) | Direction=VDI → Host
+[2026-07-08 12:54:01.723] PROGRESS | ID=49e320203cca4b40aaf4a01d4c3c1e3e | File=100MB.bin | 25% complete | Speed=9.95 MB/s | Elapsed=00:02
+[2026-07-08 12:54:02.936] PROGRESS | ID=49e320203cca4b40aaf4a01d4c3c1e3e | File=100MB.bin | 50% complete | Speed=12.43 MB/s | Elapsed=00:03
+[2026-07-08 12:54:03.917] PROGRESS | ID=49e320203cca4b40aaf4a01d4c3c1e3e | File=100MB.bin | 75% complete | Speed=16.12 MB/s | Elapsed=00:04
+[2026-07-08 12:54:04.782] TRANSFER_COMPLETE | ID=49e320203cca4b40aaf4a01d4c3c1e3e | File=100MB.bin | Size=100 MB | Duration=00:05.358 | AvgSpeed=18.66 MB/s | SHA256=20492a4d0d84f8beb1767f6616229f85d44c2827b64bdbfb260ee12fa1109e0e
+[2026-07-08 12:54:26.908] TRANSFER_START | ID=f1c06a9e53784088b2878338cb2d6bdd | File=1GB.bin | Size=1 GB (1073741824 bytes) | Direction=VDI → Host
+[2026-07-08 12:54:40.567] PROGRESS | ID=f1c06a9e53784088b2878338cb2d6bdd | File=1GB.bin | 25% complete | Speed=14.55 MB/s | Elapsed=00:13
+[2026-07-08 12:54:53.782] PROGRESS | ID=f1c06a9e53784088b2878338cb2d6bdd | File=1GB.bin | 50% complete | Speed=20.58 MB/s | Elapsed=00:26
+[2026-07-08 12:55:09.132] PROGRESS | ID=f1c06a9e53784088b2878338cb2d6bdd | File=1GB.bin | 75% complete | Speed=16.02 MB/s | Elapsed=00:42
+[2026-07-08 12:55:25.191] TRANSFER_COMPLETE | ID=f1c06a9e53784088b2878338cb2d6bdd | File=1GB.bin | Size=1 GB | Duration=00:58.282 | AvgSpeed=17.57 MB/s | SHA256=49bc20df15e412a64472421e13fe86ff1c5165e18b2afccf160d4dc19fe68a14

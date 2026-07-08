@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VdiFileTransfer.Client/VdiFileTransfer.Client.csproj" />
+    <Project Path="src/VdiFileTransfer.Core/VdiFileTransfer.Core.csproj" />
+    <Project Path="src/VdiFileTransfer.Server/VdiFileTransfer.Server.csproj" />
+  </Folder>
+</Solution>

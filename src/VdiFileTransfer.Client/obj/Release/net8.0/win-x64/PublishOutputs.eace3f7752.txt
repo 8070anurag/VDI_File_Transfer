@@ -1,0 +1,7 @@
+D:\vdifile\publish\client_com\vdi-transfer-client.comhost.dll
+D:\vdifile\publish\client_com\vdi-transfer-client.dll
+D:\vdifile\publish\client_com\vdi-transfer-client.deps.json
+D:\vdifile\publish\client_com\vdi-transfer-client.runtimeconfig.json
+D:\vdifile\publish\client_com\vdi-transfer-client.pdb
+D:\vdifile\publish\client_com\VdiFileTransfer.Core.dll
+D:\vdifile\publish\client_com\VdiFileTransfer.Core.pdb

@@ -1,0 +1,3 @@
+D:\vdifile\publish\server\vdi-transfer.pdb
+D:\vdifile\publish\server\VdiFileTransfer.Core.pdb
+D:\vdifile\publish\server\vdi-transfer.exe

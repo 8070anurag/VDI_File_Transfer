@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>VdiFileTransfer.Core</RootNamespace>
+    <AssemblyName>VdiFileTransfer.Core</AssemblyName>
+    <Version>1.0.0</Version>
+    <Description>Shared protocol, models, and file transfer engine for VDI Virtual Channel</Description>
+  </PropertyGroup>
+
+</Project>
